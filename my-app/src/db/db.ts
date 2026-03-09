@@ -1,9 +1,8 @@
 import { drizzle } from "drizzle-orm/d1";
-import { employees } from "../models/employees";
-import { benefits } from "../models/benefits";
+import { employeeTable } from "./schema/employee-schema";
 
 export function setupDb(d1: any) {
   const db = drizzle(d1);
 
-  return { db, employees, benefits };
+  return { db, employeeTable };
 }
