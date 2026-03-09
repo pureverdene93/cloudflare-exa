@@ -1,0 +1,37 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-app",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-03-09",
+  "compatibility_flags": ["nodejs_compat"],
+  // "vars": {
+  // 	"MY_VAR": "my-variable",
+  // },
+  // "kv_namespaces": [
+  // 	{
+  // 		"binding": "MY_KV_NAMESPACE",
+  // 		"id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  // 	},
+  // ],
+  // "r2_buckets": [
+  // 	{
+  // 		"binding": "MY_BUCKET",
+  // 		"bucket_name": "my-bucket",
+  // 	},
+  // ],
+  // "ai": {
+  // 	"binding": "AI",
+  // },
+  // "observability": {
+  // 	"enabled": true,
+  // 	"head_sampling_rate": 1,
+  // },
+  "d1_databases": [
+    {
+      "binding": "embc_backend",
+      "database_name": "embc_backend",
+      "database_id": "70208bd2-657c-4a39-8f63-586d444fa99e",
+      "remote": true,
+    },
+  ],
+}

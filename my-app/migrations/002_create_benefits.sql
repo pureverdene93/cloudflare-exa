@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS benefits (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    eligibility_level INTEGER NOT NULL
+);
